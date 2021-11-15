@@ -10,7 +10,7 @@ At this moment (October 2021) integrated [Information on missing citizens](https
 * SSD
 ***
 ## 3. Changelog
-The application is under migrating to the Flask framework. Not all functionalities are available
+The application is under migrating to the Flask framework. Not all functionalities are available now.
 
 ***
 ## 4. How to use
