@@ -14,3 +14,10 @@ The application is under migrating to the Flask framework. Not all functionaliti
 
 ***
 ## 4. How to use
+To be provided soon  
+
+***
+## 5. Miscellaneous
+Developed in [PyCharm](https://www.jetbrains.com/pycharm/) - The Python IDE for Professional Developers.  
+License kindly provided by [JetBrains Community Support Team](https://www.jetbrains.com/community/opensource/#support)  
+![JetBrains Logo (Main) logo](https://resources.jetbrains.com/storage/products/company/brand/logos/jb_beam.svg) ![PyCharm logo](https://resources.jetbrains.com/storage/products/company/brand/logos/PyCharm.svg) ![PyCharm logo](https://resources.jetbrains.com/storage/products/company/brand/logos/PyCharm_icon.svg)
